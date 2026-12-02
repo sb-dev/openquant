@@ -17,11 +17,11 @@
     "build": "node tools/generate.ts && tsc -p tsconfig.json && node tools/bundle-check.ts"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "ajv": "8.20.0",
     "esbuild": "0.28.2",
     "json-schema-to-typescript": "16.0.0",
     "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
